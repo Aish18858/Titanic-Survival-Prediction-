@@ -1,0 +1,5 @@
+Titanic-Survival-Prediction/
+├── titanic_model.ipynb
+├── titanic_model.py
+├── README.md
+└── requirements.txt
